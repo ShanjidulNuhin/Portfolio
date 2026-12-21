@@ -3,7 +3,7 @@
  * Caches all local portfolio assets using relative paths so it works identically
  * on GitHub Pages (/Portfolio/), custom domains, and localhost.
  */
-const CACHE_NAME = "shanjidul-portfolio-v1";
+const CACHE_NAME = "shanjidul-portfolio-v2";
 
 const PRECACHE_ASSETS = [
   "./",

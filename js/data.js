@@ -203,7 +203,15 @@ window.PORTFOLIO_DATA = {
       accent: "coral",
       icon: "vs",
       desc: "IDE for C#, ASP.NET Core MVC, SQL Server, and C++/OpenGL builds.",
-      usedIn: ["The Glitch", "Shadow Fight", "City Simulation"],
+      usedIn: ["The Glitch", "City Simulation"],
+    },
+    {
+      name: "Code::Blocks",
+      category: "tools",
+      accent: "coral",
+      icon: "codeblocks",
+      desc: "C/C++ IDE used to build and compile the 2D OpenGL fighting game.",
+      usedIn: ["Shadow Fight: The Shadow Clone"],
     },
     {
       name: "OpenGL",
@@ -313,14 +321,14 @@ window.PORTFOLIO_DATA = {
       categories: ["personal", "game-gfx"],
       image: "assets/projects/shadow-fight.jpg",
       status: "Completed",
-      stack: ["C++", "OpenGL (freeglut)", "XInput"],
+      stack: ["C++", "OpenGL (freeglut)", "XInput", "Code::Blocks"],
       summary:
         "Developed a complete 2D fighting game with five playable fighters, AI opponents with difficulty levels and best-of-three matches. Implemented frame-based combat, real-time game loop and gamepad support; all graphics are drawn with OpenGL primitives.",
       highlights: [
         "Five playable fighters, AI opponents with difficulty levels, best-of-three matches",
         "Frame-based combat mechanics inside a real-time C++ game loop",
         "Gamepad input supported via XInput",
-        "All graphics drawn using OpenGL primitives",
+        "Built in Code::Blocks; all graphics drawn using OpenGL primitives",
       ],
       githubUrl: "https://github.com/ShanjidulNuhin/Shadow_Fight_Clone",
     },
