@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="gBg" cx="50%" cy="46%" r="64%">
+      <stop offset="0%" stop-color="#3c1b52"/>
+      <stop offset="52%" stop-color="#191033"/>
+      <stop offset="100%" stop-color="#080717"/>
+    </radialGradient>
+    <radialGradient id="coralGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff5e78" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#ff5e78" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd166" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#ffd166" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="padBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#303d6e"/>
+      <stop offset="52%" stop-color="#182040"/>
+      <stop offset="100%" stop-color="#0d1126"/>
+    </linearGradient>
+    <linearGradient id="padRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#45d9fd"/>
+      <stop offset="50%" stop-color="#ffd166"/>
+      <stop offset="100%" stop-color="#ff5e78"/>
+    </linearGradient>
+    <filter id="gBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="gShadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="28" stdDeviation="22" flood-color="#000" flood-opacity="0.72"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#gBg)"/>
+  <circle cx="290" cy="210" r="220" fill="url(#coralGlow)"/>
+  <circle cx="530" cy="180" r="210" fill="url(#goldGlow)"/>
+
+  <!-- Neon Reflective Floor Grid -->
+  <g stroke="#45d9fd" stroke-width="1.2" opacity="0.24">
+    <line x1="0" y1="336" x2="800" y2="336"/>
+    <line x1="0" y1="366" x2="800" y2="366"/>
+    <line x1="0" y1="402" x2="800" y2="402"/>
+    <line x1="400" y1="295" x2="-60" y2="450"/>
+    <line x1="400" y1="295" x2="150" y2="450"/>
+    <line x1="400" y1="295" x2="310" y2="450"/>
+    <line x1="400" y1="295" x2="490" y2="450"/>
+    <line x1="400" y1="295" x2="650" y2="450"/>
+    <line x1="400" y1="295" x2="860" y2="450"/>
+  </g>
+
+  <!-- Subtle Floating Glitch Slices -->
+  <g opacity="0.45">
+    <rect x="64" y="96" width="110" height="8" rx="4" fill="#45d9fd"/>
+    <rect x="618" y="302" width="128" height="8" rx="4" fill="#ff5e78"/>
+    <rect x="590" y="90" width="90" height="6" rx="3" fill="#ffd166"/>
+  </g>
+
+  <!-- Isometric Floating Game Box Left -->
+  <g transform="translate(115, 195) rotate(-14)" filter="url(#gShadow)">
+    <polygon points="0,24 52,0 104,24 52,48" fill="#ffd166"/>
+    <polygon points="0,24 52,48 52,112 0,88" fill="#c98916"/>
+    <polygon points="52,48 104,24 104,88 52,112" fill="#291d4f" stroke="#ffd166" stroke-width="1.5"/>
+    <polygon points="62,60 94,45 94,78 62,93" fill="#45d9fd" opacity="0.65"/>
+  </g>
+
+  <!-- Isometric Floating Game Box Right -->
+  <g transform="translate(585, 140) rotate(12)" filter="url(#gShadow)">
+    <polygon points="0,24 52,0 104,24 52,48" fill="#45d9fd"/>
+    <polygon points="0,24 52,48 52,108 0,84" fill="#1878a3"/>
+    <polygon points="52,48 104,24 104,84 52,108" fill="#211642" stroke="#ff5e78" stroke-width="1.5"/>
+    <circle cx="78" cy="64" r="14" fill="#ff5e78" opacity="0.8"/>
+  </g>
+
+  <!-- 3D Floating Next-Gen Game Controller -->
+  <g transform="translate(400, 215) rotate(-6)" filter="url(#gShadow)">
+    <!-- Ambient underside glow -->
+    <ellipse cx="0" cy="112" rx="185" ry="22" fill="#ff5e78" opacity="0.22" filter="url(#gBlur)"/>
+
+    <!-- Controller 3D Extruded Back Shell -->
+    <path d="M-158,-30 C-170,12 -184,78 -154,102 C-130,122 -96,86 -72,62 L72,62 C96,86 130,122 154,102 C184,78 170,12 158,-30 C142,-78 96,-88 46,-74 L-46,-74 C-96,-88 -142,-78 -158,-30 Z"
+          fill="#0d1124" transform="translate(0, 14)" stroke="#ff5e78" stroke-width="2" stroke-opacity="0.5"/>
+
+    <!-- Main Controller Body -->
+    <path d="M-158,-30 C-170,12 -184,78 -154,102 C-130,122 -96,86 -72,62 L72,62 C96,86 130,122 154,102 C184,78 170,12 158,-30 C142,-78 96,-88 46,-74 L-46,-74 C-96,-88 -142,-78 -158,-30 Z"
+          fill="url(#padBody)" stroke="url(#padRim)" stroke-width="4"/>
+
+    <!-- Top Lightbar -->
+    <rect x="-52" y="-68" width="104" height="10" rx="5" fill="#45d9fd" filter="url(#gBlur)"/>
+    <rect x="-48" y="-34" width="96" height="50" rx="12" fill="#0d1329" stroke="#3c4f8f" stroke-width="2"/>
+
+    <!-- Glowing D-Pad -->
+    <g transform="translate(-100, -10)">
+      <rect x="-32" y="-11" width="64" height="22" rx="5" fill="#0b1024" stroke="#45d9fd" stroke-width="2"/>
+      <rect x="-11" y="-32" width="22" height="64" rx="5" fill="#0b1024" stroke="#45d9fd" stroke-width="2"/>
+      <circle cx="0" cy="0" r="6" fill="#45d9fd"/>
+    </g>
+
+    <!-- Thumbsticks -->
+    <circle cx="-54" cy="34" r="22" fill="#0a0e20" stroke="#5366a8" stroke-width="3"/>
+    <circle cx="-54" cy="34" r="14" fill="#1e2a52"/>
+    <circle cx="54" cy="34" r="22" fill="#0a0e20" stroke="#5366a8" stroke-width="3"/>
+    <circle cx="54" cy="34" r="14" fill="#1e2a52"/>
+
+    <!-- Face Action Buttons (Arcade neon) -->
+    <g filter="url(#gBlur)">
+      <circle cx="102" cy="-32" r="11" fill="#ffd166"/>
+      <circle cx="128" cy="-8" r="11" fill="#ff5e78"/>
+      <circle cx="76" cy="-8" r="11" fill="#45d9fd"/>
+      <circle cx="102" cy="18" r="11" fill="#38f9a7"/>
+    </g>
+
+    <!-- Specular curve -->
+    <path d="M-116,-54 Q0,-80 116,-54" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.18" stroke-linecap="round"/>
+  </g>
+</svg>

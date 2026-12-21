@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="muBg" cx="50%" cy="48%" r="62%">
+      <stop offset="0%" stop-color="#1d3566"/>
+      <stop offset="56%" stop-color="#0d1533"/>
+      <stop offset="100%" stop-color="#060917"/>
+    </radialGradient>
+    <radialGradient id="muGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38f9a7" stop-opacity="0.38"/>
+      <stop offset="60%" stop-color="#45d9fd" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#45d9fd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="muScreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#142b57"/>
+      <stop offset="100%" stop-color="#0a122a"/>
+    </linearGradient>
+    <linearGradient id="muGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#27427a" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#121e42" stop-opacity="0.94"/>
+    </linearGradient>
+    <filter id="muShadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="26" stdDeviation="20" flood-color="#000" flood-opacity="0.72"/>
+    </filter>
+    <filter id="muNeon" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#muBg)"/>
+  <circle cx="400" cy="220" r="240" fill="url(#muGlow)"/>
+
+  <!-- Dual Angled Smartphones (Team / University Mobile App Vibe) -->
+  <!-- Back Phone Right -->
+  <g transform="translate(476, 232) rotate(12)" filter="url(#muShadow)" opacity="0.92">
+    <rect x="-80" y="-142" width="160" height="284" rx="28" fill="#0d1329" stroke="#38f9a7" stroke-width="3"/>
+    <rect x="-70" y="-130" width="140" height="260" rx="22" fill="url(#muScreen)"/>
+    <rect x="-54" y="-102" width="108" height="72" rx="14" fill="url(#muGlass)" stroke="#38f9a7" stroke-opacity="0.4"/>
+    <path d="M-40 -52 L-16 -76 L6 -60 L38 -86" fill="none" stroke="#38f9a7" stroke-width="4" stroke-linecap="round"/>
+    <rect x="-54" y="-14" width="108" height="42" rx="10" fill="url(#muGlass)"/>
+    <rect x="-54" y="40" width="108" height="42" rx="10" fill="url(#muGlass)"/>
+    <rect x="-54" y="94" width="76" height="14" rx="7" fill="#ffd166" opacity="0.8"/>
+  </g>
+
+  <!-- Main Front Phone Left-Center -->
+  <g transform="translate(332, 224) rotate(-8)" filter="url(#muShadow)">
+    <rect x="-92" y="-164" width="192" height="334" rx="32" fill="#090e20" stroke="#45d9fd" stroke-width="2" transform="translate(8, 8)"/>
+    <rect x="-94" y="-166" width="188" height="332" rx="32" fill="#0f1730" stroke="#45d9fd" stroke-width="3.5"/>
+    <rect x="-83" y="-154" width="166" height="308" rx="25" fill="url(#muScreen)"/>
+    <rect x="-24" y="-144" width="48" height="9" rx="4.5" fill="#070a18"/>
+
+    <!-- Top Highlight Card -->
+    <rect x="-68" y="-118" width="136" height="92" rx="16" fill="url(#muGlass)" stroke="#45d9fd" stroke-opacity="0.5"/>
+    <circle cx="-38" cy="-84" r="16" fill="#45d9fd" opacity="0.28" stroke="#45d9fd" stroke-width="2"/>
+    <rect x="-12" y="-94" width="66" height="8" rx="4" fill="#f4f7ff" opacity="0.9"/>
+    <rect x="-12" y="-78" width="48" height="6" rx="3" fill="#9fb5ea" opacity="0.65"/>
+    <rect x="-54" y="-52" width="108" height="12" rx="6" fill="#38f9a7" opacity="0.85"/>
+
+    <!-- Grid Modules -->
+    <rect x="-68" y="-12" width="62" height="64" rx="14" fill="url(#muGlass)" stroke="#ffd166" stroke-opacity="0.4"/>
+    <circle cx="-37" cy="14" r="11" fill="#ffd166" opacity="0.9"/>
+    <rect x="-54" y="34" width="34" height="6" rx="3" fill="#fff" opacity="0.75"/>
+
+    <rect x="6" y="-12" width="62" height="64" rx="14" fill="url(#muGlass)" stroke="#b388ff" stroke-opacity="0.4"/>
+    <circle cx="37" cy="14" r="11" fill="#b388ff" opacity="0.9"/>
+    <rect x="20" y="34" width="34" height="6" rx="3" fill="#fff" opacity="0.75"/>
+
+    <!-- Bottom Nav Bar -->
+    <rect x="-68" y="68" width="136" height="62" rx="14" fill="#0b132b" stroke="#45d9fd" stroke-opacity="0.25"/>
+    <rect x="-52" y="84" width="104" height="8" rx="4" fill="#45d9fd" opacity="0.7"/>
+    <rect x="-52" y="100" width="74" height="6" rx="3" fill="#9fb5ea" opacity="0.5"/>
+    <rect x="-26" y="140" width="52" height="4" rx="2" fill="#fff" opacity="0.4"/>
+
+    <!-- Gloss Reflection -->
+    <polygon points="-83,-154 34,-154 -56,154 -83,154" fill="#fff" opacity="0.06"/>
+  </g>
+
+  <!-- Subtle Floating Accents -->
+  <circle cx="156" cy="138" r="16" fill="#45d9fd" opacity="0.55" filter="url(#muNeon)"/>
+  <circle cx="642" cy="112" r="12" fill="#ffd166" opacity="0.65" filter="url(#muNeon)"/>
+  <circle cx="614" cy="340" r="18" fill="#b388ff" opacity="0.45" filter="url(#muNeon)"/>
+</svg>

@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MD. Shanjidul Islam — Frontend Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Frontend Developer portfolio of Md. Shanjidul Islam — building smooth, responsive web applications with React, Next.js, ASP.NET Core, and C++/OpenGL."
+    />
+    <meta name="theme-color" content="#060914" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Shanjidul.dev" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
+    <link rel="apple-touch-icon" href="assets/icon.svg" />
+
+    <!-- Modern Frontend Developer Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Subtle Ambient Cursor Spotlight & Depth Orbs -->
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+    <div class="ambient-orb orb-1" aria-hidden="true"></div>
+    <div class="ambient-orb orb-2" aria-hidden="true"></div>
+    <div class="ambient-orb orb-3" aria-hidden="true"></div>
+
+    <!-- Fixed Glass Navigation Bar -->
+    <header class="site-header" id="topNav">
+      <div class="nav-inner">
+        <a href="#hero" class="brand">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>Shanjidul<span class="brand-accent">.dev</span></span>
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+          <a href="#about" class="nav-link" data-section="about">About</a>
+          <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+          <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+          <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a
+            href="https://github.com/ShanjidulNuhin"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="nav-ghost"
+          >
+            GitHub ↗
+          </a>
+          <a href="#contact" class="nav-cta">Hire Me</a>
+          <button
+            type="button"
+            class="nav-menu-btn"
+            id="menuToggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+      <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    </header>
+
+    <!-- Toast Notifications -->
+    <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+    <main>
+      <!-- ================= HERO SECTION ================= -->
+      <section class="hero-stage" id="hero">
+        <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+        <div class="container hero-grid">
+          <!-- Left: Developer Intro -->
+          <div class="hero-copy">
+            <div class="status-pill reveal-now">
+              <span class="pulse-dot"></span>
+              <span>Available for Frontend Developer Roles</span>
+            </div>
+
+            <h1 class="hero-title reveal-now">
+              Hi, I'm <span class="grad-text">Md. Shanjidul</span><br />
+              <span>Islam</span>
+            </h1>
+
+            <div class="hero-role-line reveal-now">
+              <span class="code-bracket">&lt;</span>
+              <span id="roleTyped">Frontend Developer</span>
+              <span class="type-caret" aria-hidden="true">|</span>
+              <span class="code-bracket">/&gt;</span>
+            </div>
+
+            <p class="hero-lead reveal-now">
+              Computer Science &amp; Engineering student at <strong>AIUB</strong> focused on building
+              clean, responsive web applications with <strong>React</strong>, <strong>Next.js</strong> &amp;
+              <strong>ASP.NET Core</strong> — alongside <strong>C++/OpenGL</strong> graphics and software projects.
+            </p>
+
+            <div class="hero-actions reveal-now">
+              <a href="#projects" class="btn-3d btn-primary">
+                View Projects
+                <span aria-hidden="true">→</span>
+              </a>
+              <a href="#contact" class="btn-3d btn-glass">
+                Send an Email
+              </a>
+              <a
+                href="https://github.com/ShanjidulNuhin"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-3d btn-outline"
+              >
+                GitHub ↗
+              </a>
+            </div>
+
+            <div class="hero-status-strip reveal-now" id="heroStatusStrip"></div>
+          </div>
+
+          <!-- Right: Interactive 3D Developer Portrait Card -->
+          <div class="hero-visual reveal-now">
+            <div class="profile-3d-scene">
+              <div class="profile-3d-card" data-tilt data-tilt-max="12">
+                <div class="card-glare" aria-hidden="true"></div>
+                <div class="card-ring" aria-hidden="true"></div>
+
+                <div class="p3d-top">
+                  <span class="p3d-label">Frontend Engineer</span>
+                  <span class="p3d-dot-row" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </span>
+                </div>
+
+                <div class="p3d-photo-wrap">
+                  <img
+                    src="assets/avatar.jpg"
+                    alt="Portrait of Md. Shanjidul Islam"
+                    class="p3d-photo"
+                  />
+                  <div class="p3d-photo-rim" aria-hidden="true"></div>
+                </div>
+
+                <div class="p3d-meta">
+                  <h2>MD. SHANJIDUL ISLAM</h2>
+                  <p>Dhaka, Bangladesh · AIUB CSE</p>
+                </div>
+
+                <!-- Floating Z-Depth Tech Chips -->
+                <div class="float-chip chip-react" aria-hidden="true">
+                  <span class="chip-dot cyan"></span> React / Next.js
+                </div>
+                <div class="float-chip chip-net" aria-hidden="true">
+                  <span class="chip-dot mint"></span> ASP.NET Core
+                </div>
+                <div class="float-chip chip-gl" aria-hidden="true">
+                  <span class="chip-dot gold"></span> C++ / OpenGL
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+          <span class="scroll-mouse"></span>
+          <span>SCROLL</span>
+        </a>
+      </section>
+
+      <!-- Tech Marquee Strip -->
+      <div class="tech-marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>TypeScript</span>
+          <span>React</span><span>Next.js</span><span>Node.js</span><span>Nest.js</span>
+          <span>ASP.NET Core MVC</span><span>Entity Framework Core</span><span>C#</span><span>C++</span>
+          <span>OpenGL</span><span>PostgreSQL</span><span>SQL Server</span><span>Flutter</span><span>Git</span>
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>TypeScript</span>
+          <span>React</span><span>Next.js</span><span>Node.js</span><span>Nest.js</span>
+          <span>ASP.NET Core MVC</span><span>Entity Framework Core</span><span>C#</span><span>C++</span>
+          <span>OpenGL</span><span>PostgreSQL</span><span>SQL Server</span><span>Flutter</span><span>Git</span>
+        </div>
+      </div>
+
+      <!-- ================= ABOUT SECTION ================= -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">ABOUT ME</span>
+            <h2 class="section-title">Developer Profile</h2>
+            <p class="section-sub">Background, academic training, and how to reach me directly</p>
+          </div>
+
+          <div class="profile-grid reveal">
+            <!-- Left: Portrait & Core Focus -->
+            <div class="glass-card portrait-panel" data-tilt data-tilt-max="7">
+              <div class="card-topbar">
+                <span>PROFILE</span>
+                <span class="badge-pill mint">OPEN TO WORK</span>
+              </div>
+
+              <div class="avatar-frame">
+                <img src="assets/avatar.jpg" alt="Md. Shanjidul Islam" />
+              </div>
+
+              <div class="portrait-meta">
+                <h3 class="portrait-name" id="cardName">MD. SHANJIDUL ISLAM</h3>
+                <p class="portrait-class">Frontend Developer</p>
+              </div>
+
+              <div class="stat-bars" id="focusAreas"></div>
+
+              <div class="quick-links-row">
+                <a
+                  href="https://github.com/ShanjidulNuhin"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mini-link"
+                >
+                  GitHub ↗
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/shanjidul-islam-40570b397"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mini-link"
+                >
+                  LinkedIn ↗
+                </a>
+              </div>
+            </div>
+
+            <!-- Right: Summary & Education -->
+            <div class="profile-right">
+              <div class="glass-card summary-panel" data-tilt data-tilt-max="4">
+                <div class="card-topbar">
+                  <span>PROFESSIONAL SUMMARY</span>
+                  <span class="badge-pill cyan">BIO</span>
+                </div>
+                <p class="summary-text" id="summaryText"></p>
+                <div class="summary-footer">
+                  <span class="seeking-pill">
+                    <span class="pulse-dot"></span>
+                    Seeking a Frontend Developer Role
+                  </span>
+                </div>
+              </div>
+
+              <div class="info-cards-grid">
+                <div class="glass-card info-card" data-tilt data-tilt-max="6">
+                  <div class="card-topbar">
+                    <span>EDUCATION</span>
+                    <span class="badge-pill gold">AIUB</span>
+                  </div>
+                  <div class="info-card-body">
+                    <h3 class="edu-degree" id="eduDegree"></h3>
+                    <p class="edu-school" id="eduSchool"></p>
+                    <div class="edu-badges">
+                      <span class="soft-tag tag-gold" id="eduSemester"></span>
+                      <span class="soft-tag tag-mint">CSE</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="glass-card info-card" data-tilt data-tilt-max="6">
+                  <div class="card-topbar">
+                    <span>CONTACT INFO</span>
+                    <span class="badge-pill mint">DIRECT</span>
+                  </div>
+                  <ul class="contact-mini-list">
+                    <li>
+                      <span class="mini-key">LOC</span>
+                      <span id="spawnLocation"></span>
+                    </li>
+                    <li>
+                      <span class="mini-key">TEL</span>
+                      <button type="button" class="copy-inline" id="copyPhoneBtn">
+                        <span id="spawnPhone"></span>
+                        <span class="copy-tag">COPY</span>
+                      </button>
+                    </li>
+                    <li>
+                      <span class="mini-key">MAIL</span>
+                      <button type="button" class="copy-inline" id="copyEmailBtn">
+                        <span id="spawnEmail"></span>
+                        <span class="copy-tag">COPY</span>
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SKILLS SECTION ================= -->
+      <section class="section section-alt" id="skills">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">TECHNICAL SKILLS</span>
+            <h2 class="section-title">Tools &amp; Technologies</h2>
+            <p class="section-sub">Filter by category or select any skill to see where I have applied it</p>
+          </div>
+
+          <div class="filter-bar reveal" id="skillTabs" role="tablist" aria-label="Skill categories"></div>
+
+          <div class="glass-card skills-panel reveal">
+            <div class="card-topbar">
+              <span>TECH STACK</span>
+              <span id="skillCountLabel" class="mono-dim">19 SKILLS</span>
+            </div>
+
+            <div class="skills-grid" id="skillsGrid"></div>
+
+            <div class="skill-inspector" id="skillInspector">
+              <div class="inspector-icon" id="inspectorIcon"></div>
+              <div class="inspector-body">
+                <div class="inspector-head">
+                  <span class="inspector-name" id="inspectorName">Select a skill</span>
+                  <span class="inspector-cat" id="inspectorCat">STACK</span>
+                </div>
+                <p class="inspector-desc" id="inspectorDesc">
+                  Hover or select any technology above to inspect how it is used across my projects.
+                </p>
+                <div class="inspector-used" id="inspectorUsed"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PROJECTS SECTION (8 REPOS) ================= -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">SELECTED WORK</span>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-sub">
+              8 personal and university projects with direct GitHub links — click any card for full details
+            </p>
+          </div>
+
+          <div class="filter-bar reveal" id="projectFilters" role="tablist" aria-label="Project filters"></div>
+
+          <div class="projects-grid reveal" id="projectsGrid"></div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT / DIRECT GMAIL SECTION ================= -->
+      <section class="section section-alt" id="contact">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">GET IN TOUCH</span>
+            <h2 class="section-title">Contact &amp; Direct Email</h2>
+            <p class="section-sub">
+              Send a message straight to my Gmail inbox — open to frontend developer roles and collaborations
+            </p>
+          </div>
+
+          <div class="contact-grid reveal">
+            <!-- Direct Links Card -->
+            <div class="glass-card contact-channels">
+              <div class="card-topbar">
+                <span>DIRECT CHANNELS</span>
+                <span class="status-online">● AVAILABLE</span>
+              </div>
+
+              <div class="channel-list">
+                <a class="channel-card" href="mailto:shanjidshanjidulislam1234@gmail.com">
+                  <span class="channel-badge gold">MAIL</span>
+                  <div class="channel-info">
+                    <span class="channel-label">GMAIL</span>
+                    <span class="channel-value">shanjidshanjidulislam1234@gmail.com</span>
+                  </div>
+                  <span class="channel-arrow">↗</span>
+                </a>
+
+                <a class="channel-card" href="tel:01620415207">
+                  <span class="channel-badge mint">TEL</span>
+                  <div class="channel-info">
+                    <span class="channel-label">PHONE</span>
+                    <span class="channel-value">01620415207</span>
+                  </div>
+                  <span class="channel-arrow">↗</span>
+                </a>
+
+                <a
+                  class="channel-card"
+                  href="https://github.com/ShanjidulNuhin"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="channel-badge cyan">GIT</span>
+                  <div class="channel-info">
+                    <span class="channel-label">GITHUB</span>
+                    <span class="channel-value">github.com/ShanjidulNuhin</span>
+                  </div>
+                  <span class="channel-arrow">↗</span>
+                </a>
+
+                <a
+                  class="channel-card"
+                  href="https://www.linkedin.com/in/shanjidul-islam-40570b397"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="channel-badge violet">IN</span>
+                  <div class="channel-info">
+                    <span class="channel-label">LINKEDIN</span>
+                    <span class="channel-value">linkedin.com/in/shanjidul-islam-40570b397</span>
+                  </div>
+                  <span class="channel-arrow">↗</span>
+                </a>
+              </div>
+
+              <div class="save-note">
+                <span class="soft-tag tag-mint">Dhaka, Bangladesh</span>
+                <span class="soft-tag tag-cyan">Open to Frontend Roles</span>
+              </div>
+            </div>
+
+            <!-- Direct Email Form -->
+            <div class="glass-card contact-form-panel">
+              <div class="card-topbar">
+                <span>SEND AN EMAIL</span>
+                <span class="badge-pill gold">DIRECT TO GMAIL</span>
+              </div>
+
+              <form
+                id="contactForm"
+                class="contact-form"
+                action="https://formsubmit.co/shanjidshanjidulislam1234@gmail.com"
+                method="POST"
+                target="_blank"
+                novalidate
+              >
+                <input type="hidden" name="_captcha" value="false" />
+                <input type="hidden" name="_template" value="table" />
+                <div class="form-row-2">
+                  <div class="form-row">
+                    <label for="senderName">Your Name</label>
+                    <input type="text" id="senderName" name="name" placeholder="Name or company" required />
+                  </div>
+                  <div class="form-row">
+                    <label for="senderEmail">Your Email</label>
+                    <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required />
+                  </div>
+                </div>
+                <div class="form-row">
+                  <label for="senderSubject">Subject</label>
+                  <input type="text" id="senderSubject" name="subject" placeholder="Frontend Developer Role / Collaboration" required />
+                </div>
+                <div class="form-row">
+                  <label for="senderMessage">Message</label>
+                  <textarea id="senderMessage" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn-3d btn-primary" id="sendEmailBtn">
+                    Send Email
+                    <span aria-hidden="true">→</span>
+                  </button>
+                  <button type="button" class="btn-3d btn-glass" id="openGmailBtn">
+                    Open in Gmail ↗
+                  </button>
+                  <button type="button" class="btn-3d btn-outline" id="copyMessageBtn">
+                    Copy
+                  </button>
+                </div>
+
+                <p class="form-status" id="formStatus" role="status"></p>
+                <p class="form-note">
+                  Delivers directly to <strong>shanjidshanjidulislam1234@gmail.com</strong>.
+                  Add a free <strong>Web3Forms</strong> key in <code>js/data.js</code> for instant silent in-page sending,
+                  or click <strong>Open in Gmail ↗</strong> anytime.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Clean Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-brand">
+          <span class="brand-mark">&lt;/&gt;</span>
+          MD. SHANJIDUL ISLAM
+        </p>
+        <p class="footer-copy">© 2026 Md. Shanjidul Islam · Frontend Developer Portfolio</p>
+        <a href="#hero" class="btn-3d btn-outline btn-sm">↑ Back to Top</a>
+      </div>
+    </footer>
+
+    <!-- Project Details Modal -->
+    <div class="modal-backdrop" id="projectModal" hidden aria-hidden="true">
+      <div class="glass-card modal-window" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="card-topbar">
+          <span id="modalIndex">PROJECT 01</span>
+          <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">✕</button>
+        </div>
+
+        <div class="modal-banner" id="modalBanner"></div>
+
+        <div class="modal-body">
+          <div class="modal-meta-row">
+            <span class="soft-tag" id="modalCategoryBadge">WEB &amp; AI</span>
+            <span class="soft-tag tag-dark" id="modalType">Personal Project</span>
+            <span class="soft-tag tag-mint" id="modalStatus">Completed</span>
+          </div>
+
+          <h3 class="modal-title" id="modalTitle">Project Title</h3>
+          <p class="modal-summary" id="modalSummary"></p>
+
+          <h4 class="modal-subhead">Key Highlights</h4>
+          <ul class="modal-highlights" id="modalHighlights"></ul>
+
+          <h4 class="modal-subhead">Technology Stack</h4>
+          <div class="modal-stack" id="modalStack"></div>
+
+          <div class="modal-actions">
+            <a
+              href="https://github.com/ShanjidulNuhin"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-3d btn-primary"
+              id="modalGithubLink"
+            >
+              View on GitHub ↗
+            </a>
+            <button type="button" class="btn-3d btn-outline" id="modalDismissBtn">
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/sprites.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="mBg" cx="50%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#2c1d61"/>
+      <stop offset="56%" stop-color="#111233"/>
+      <stop offset="100%" stop-color="#060817"/>
+    </radialGradient>
+    <radialGradient id="mGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b388ff" stop-opacity="0.48"/>
+      <stop offset="60%" stop-color="#45d9fd" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#45d9fd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screenGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#13224f"/>
+      <stop offset="100%" stop-color="#090e26"/>
+    </linearGradient>
+    <linearGradient id="cardGradM" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#283d78" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#141e42" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="mNeon" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="mShadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="28" stdDeviation="24" flood-color="#000" flood-opacity="0.72"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#mBg)"/>
+  <circle cx="400" cy="220" r="240" fill="url(#mGlow)"/>
+
+  <!-- Floating 3D Translucent Glass Cubes -->
+  <g filter="url(#mShadow)" opacity="0.88">
+    <g transform="translate(150, 128) rotate(-18)">
+      <polygon points="0,18 32,0 64,18 32,36" fill="#45d9fd" opacity="0.7"/>
+      <polygon points="0,18 32,36 32,70 0,52" fill="#1778a8" opacity="0.8"/>
+      <polygon points="32,36 64,18 64,52 32,70" fill="#2c2463" opacity="0.85"/>
+    </g>
+    <g transform="translate(585, 210) rotate(16)">
+      <polygon points="0,20 36,0 72,20 36,40" fill="#38f9a7" opacity="0.7"/>
+      <polygon points="0,20 36,40 36,78 0,58" fill="#13855d" opacity="0.8"/>
+      <polygon points="36,40 72,20 72,58 36,78" fill="#1c2354" opacity="0.85"/>
+    </g>
+    <circle cx="620" cy="112" r="18" fill="#b388ff" opacity="0.55" filter="url(#mNeon)"/>
+    <circle cx="195" cy="306" r="14" fill="#ffd166" opacity="0.65" filter="url(#mNeon)"/>
+  </g>
+
+  <!-- Floating 3D Angled Smartphone -->
+  <g transform="translate(400, 224) rotate(-8)" filter="url(#mShadow)">
+    <!-- Side depth thickness -->
+    <rect x="-102" y="-176" width="212" height="356" rx="34" fill="#0b0e21" stroke="#5368ab" stroke-width="2" transform="translate(10, 8)"/>
+    <!-- Phone Outer Bezel -->
+    <rect x="-104" y="-178" width="208" height="356" rx="34" fill="#11162e" stroke="#b388ff" stroke-width="4"/>
+    <!-- Screen -->
+    <rect x="-92" y="-164" width="184" height="328" rx="26" fill="url(#screenGrad)"/>
+    <!-- Dynamic Island / Notch -->
+    <rect x="-28" y="-154" width="56" height="10" rx="5" fill="#070a18"/>
+
+    <!-- Flutter-inspired Folded Geometric 3D Ribbon Emblem -->
+    <g transform="translate(0, -68)" filter="url(#mNeon)">
+      <polygon points="0,-44 42,-2 -2,42 -24,20" fill="#45d9fd"/>
+      <polygon points="4,-2 44,38 20,62 -20,22" fill="#38f9a7"/>
+      <polygon points="-20,22 2,44 -18,64 -40,42" fill="#b388ff"/>
+    </g>
+
+    <!-- Sleek Mobile UI Cards (no text) -->
+    <rect x="-74" y="16" width="148" height="58" rx="14" fill="url(#cardGradM)" stroke="#45d9fd" stroke-opacity="0.5"/>
+    <circle cx="-48" cy="45" r="14" fill="#38f9a7" opacity="0.9"/>
+    <rect x="-24" y="34" width="80" height="8" rx="4" fill="#f1f4ff" opacity="0.85"/>
+    <rect x="-24" y="49" width="54" height="6" rx="3" fill="#8ea4e0" opacity="0.6"/>
+
+    <rect x="-74" y="86" width="68" height="58" rx="14" fill="url(#cardGradM)" stroke="#ffd166" stroke-opacity="0.5"/>
+    <circle cx="-40" cy="108" r="10" fill="#ffd166" opacity="0.9"/>
+    <rect x="-58" y="126" width="36" height="6" rx="3" fill="#f1f4ff" opacity="0.7"/>
+
+    <rect x="6" y="86" width="68" height="58" rx="14" fill="url(#cardGradM)" stroke="#b388ff" stroke-opacity="0.5"/>
+    <circle cx="40" cy="108" r="10" fill="#ff5e78" opacity="0.9"/>
+    <rect x="22" y="126" width="36" height="6" rx="3" fill="#f1f4ff" opacity="0.7"/>
+
+    <!-- Home Indicator Bar -->
+    <rect x="-32" y="150" width="64" height="4" rx="2" fill="#f1f4ff" opacity="0.45"/>
+
+    <!-- Diagonal glossy screen highlight -->
+    <polygon points="-92,-164 42,-164 -68,164 -92,164" fill="#ffffff" opacity="0.06"/>
+  </g>
+
+  <!-- Floating Mini UI Card Chip (Front Right) -->
+  <g transform="translate(495, 108) rotate(8)" filter="url(#mShadow)">
+    <rect x="0" y="0" width="112" height="56" rx="14" fill="url(#cardGradM)" stroke="#38f9a7" stroke-width="2"/>
+    <circle cx="24" cy="28" r="10" fill="#38f9a7"/>
+    <rect x="44" y="18" width="52" height="8" rx="4" fill="#fff" opacity="0.85"/>
+    <rect x="44" y="32" width="36" height="6" rx="3" fill="#45d9fd" opacity="0.7"/>
+  </g>
+</svg>

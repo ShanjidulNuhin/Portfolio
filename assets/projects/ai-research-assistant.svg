@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <radialGradient id="bgGlow1" cx="52%" cy="46%" r="60%">
+      <stop offset="0%" stop-color="#173866"/>
+      <stop offset="55%" stop-color="#0d1736"/>
+      <stop offset="100%" stop-color="#060916"/>
+    </radialGradient>
+    <radialGradient id="cyanOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#45d9fd" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#45d9fd" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mintOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38f9a7" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#38f9a7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e315e" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0d152e" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="glassEdge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#45d9fd" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#38f9a7" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#b388ff" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="lensGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#45d9fd" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38f9a7" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="floorGrid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#45d9fd" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#45d9fd" stop-opacity="0.22"/>
+    </linearGradient>
+    <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow3d" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#000" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <!-- Backdrop -->
+  <rect width="800" height="450" fill="url(#bgGlow1)"/>
+  <circle cx="430" cy="200" r="240" fill="url(#cyanOrb)"/>
+  <circle cx="620" cy="140" r="180" fill="url(#mintOrb)"/>
+
+  <!-- 3D Perspective Grid Floor -->
+  <g stroke="url(#floorGrid)" stroke-width="1.2" opacity="0.65">
+    <line x1="0" y1="330" x2="800" y2="330"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="0" y1="398" x2="800" y2="398"/>
+    <line x1="0" y1="442" x2="800" y2="442"/>
+    <line x1="400" y1="290" x2="-40" y2="450"/>
+    <line x1="400" y1="290" x2="140" y2="450"/>
+    <line x1="400" y1="290" x2="290" y2="450"/>
+    <line x1="400" y1="290" x2="400" y2="450"/>
+    <line x1="400" y1="290" x2="510" y2="450"/>
+    <line x1="400" y1="290" x2="660" y2="450"/>
+    <line x1="400" y1="290" x2="840" y2="450"/>
+  </g>
+
+  <!-- Neural Citation Network (back layer) -->
+  <g stroke="#45d9fd" stroke-width="1.8" opacity="0.45">
+    <line x1="120" y1="110" x2="240" y2="170"/>
+    <line x1="120" y1="110" x2="310" y2="95"/>
+    <line x1="680" y1="105" x2="560" y2="165"/>
+    <line x1="680" y1="105" x2="640" y2="250"/>
+    <line x1="145" y1="305" x2="240" y2="265"/>
+    <line x1="640" y1="250" x2="545" y2="280"/>
+  </g>
+  <g filter="url(#glowSoft)">
+    <circle cx="120" cy="110" r="8" fill="#45d9fd"/>
+    <circle cx="310" cy="95" r="5" fill="#38f9a7"/>
+    <circle cx="680" cy="105" r="9" fill="#ffd166"/>
+    <circle cx="640" cy="250" r="7" fill="#b388ff"/>
+    <circle cx="145" cy="305" r="6" fill="#38f9a7"/>
+  </g>
+
+  <!-- Left Floating Back Card (PDF Source) -->
+  <g transform="translate(118, 128) rotate(-8) skewY(4)" filter="url(#shadow3d)">
+    <rect x="0" y="0" width="160" height="202" rx="14" fill="url(#glassCard)" stroke="url(#glassEdge)" stroke-width="2"/>
+    <rect x="18" y="20" width="44" height="16" rx="5" fill="#ff5e78" opacity="0.85"/>
+    <rect x="18" y="50" width="124" height="10" rx="4" fill="#45d9fd" opacity="0.7"/>
+    <rect x="18" y="72" width="108" height="7" rx="3" fill="#8ca1d4" opacity="0.45"/>
+    <rect x="18" y="88" width="120" height="7" rx="3" fill="#8ca1d4" opacity="0.45"/>
+    <rect x="18" y="104" width="90" height="7" rx="3" fill="#8ca1d4" opacity="0.35"/>
+    <rect x="18" y="130" width="124" height="48" rx="8" fill="#0a1226" stroke="#38f9a7" stroke-opacity="0.4"/>
+    <path d="M28 164 L52 148 L74 156 L98 140 L128 152" fill="none" stroke="#38f9a7" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right Floating Back Card (Search Citations) -->
+  <g transform="translate(526, 114) rotate(7) skewY(-4)" filter="url(#shadow3d)">
+    <rect x="0" y="0" width="162" height="196" rx="14" fill="url(#glassCard)" stroke="#b388ff" stroke-opacity="0.75" stroke-width="2"/>
+    <circle cx="28" cy="28" r="10" fill="#ffd166" opacity="0.85"/>
+    <rect x="46" y="22" width="94" height="10" rx="4" fill="#e6edff" opacity="0.75"/>
+    <rect x="18" y="54" width="126" height="36" rx="8" fill="#0a1226" stroke="#45d9fd" stroke-opacity="0.35"/>
+    <circle cx="34" cy="72" r="7" fill="#38f9a7"/>
+    <rect x="48" y="64" width="80" height="6" rx="3" fill="#c9d7fa" opacity="0.7"/>
+    <rect x="48" y="75" width="58" height="5" rx="2.5" fill="#7c8fbe" opacity="0.6"/>
+    <rect x="18" y="100" width="126" height="36" rx="8" fill="#0a1226" stroke="#b388ff" stroke-opacity="0.35"/>
+    <circle cx="34" cy="118" r="7" fill="#45d9fd"/>
+    <rect x="48" y="110" width="76" height="6" rx="3" fill="#c9d7fa" opacity="0.7"/>
+    <rect x="48" y="121" width="66" height="5" rx="2.5" fill="#7c8fbe" opacity="0.6"/>
+    <rect x="18" y="150" width="84" height="24" rx="12" fill="url(#glassEdge)" opacity="0.85"/>
+  </g>
+
+  <!-- Main Center 3D Dashboard Glass Panel -->
+  <g transform="translate(226, 76)" filter="url(#shadow3d)">
+    <!-- 3D bottom extrusion thickness -->
+    <rect x="4" y="10" width="348" height="258" rx="18" fill="#0a1633" stroke="#284c82" stroke-width="1.5"/>
+    <rect x="0" y="0" width="348" height="258" rx="18" fill="url(#glassCard)" stroke="url(#glassEdge)" stroke-width="2.5"/>
+    <!-- Window Dots -->
+    <circle cx="22" cy="20" r="5" fill="#ff5e78"/>
+    <circle cx="38" cy="20" r="5" fill="#ffd166"/>
+    <circle cx="54" cy="20" r="5" fill="#38f9a7"/>
+    <rect x="76" y="14" width="248" height="12" rx="6" fill="#091124" stroke="#365082"/>
+    <rect x="86" y="17" width="90" height="6" rx="3" fill="#45d9fd" opacity="0.6"/>
+
+    <!-- Sidebar -->
+    <rect x="16" y="42" width="74" height="200" rx="10" fill="#0a1226" opacity="0.85"/>
+    <rect x="26" y="56" width="54" height="8" rx="4" fill="#38f9a7" opacity="0.8"/>
+    <rect x="26" y="76" width="46" height="7" rx="3.5" fill="#45d9fd" opacity="0.35"/>
+    <rect x="26" y="94" width="52" height="7" rx="3.5" fill="#8ca1d4" opacity="0.3"/>
+    <rect x="26" y="112" width="40" height="7" rx="3.5" fill="#8ca1d4" opacity="0.3"/>
+    <rect x="26" y="130" width="48" height="7" rx="3.5" fill="#8ca1d4" opacity="0.3"/>
+
+    <!-- Main Chat / Report Panel -->
+    <rect x="104" y="42" width="228" height="106" rx="12" fill="#0a1226" stroke="#45d9fd" stroke-opacity="0.3"/>
+    <rect x="120" y="56" width="120" height="10" rx="4" fill="#f1f4ff" opacity="0.85"/>
+    <rect x="120" y="76" width="194" height="7" rx="3" fill="#9fb5ea" opacity="0.55"/>
+    <rect x="120" y="91" width="172" height="7" rx="3" fill="#9fb5ea" opacity="0.45"/>
+    <rect x="120" y="106" width="144" height="7" rx="3" fill="#38f9a7" opacity="0.6"/>
+    <!-- Citation Pills -->
+    <rect x="120" y="124" width="38" height="14" rx="7" fill="#45d9fd" opacity="0.25" stroke="#45d9fd" stroke-width="1"/>
+    <rect x="164" y="124" width="46" height="14" rx="7" fill="#38f9a7" opacity="0.25" stroke="#38f9a7" stroke-width="1"/>
+    <rect x="216" y="124" width="42" height="14" rx="7" fill="#ffd166" opacity="0.25" stroke="#ffd166" stroke-width="1"/>
+
+    <!-- Bottom Analytics Sparkline -->
+    <rect x="104" y="160" width="228" height="82" rx="12" fill="#0a1226" stroke="#b388ff" stroke-opacity="0.25"/>
+    <g fill="#45d9fd" opacity="0.85">
+      <rect x="122" y="206" width="16" height="24" rx="3"/>
+      <rect x="148" y="192" width="16" height="38" rx="3" fill="#38f9a7"/>
+      <rect x="174" y="182" width="16" height="48" rx="3"/>
+      <rect x="200" y="196" width="16" height="34" rx="3" fill="#b388ff"/>
+      <rect x="226" y="176" width="16" height="54" rx="3" fill="#ffd166"/>
+      <rect x="252" y="188" width="16" height="42" rx="3" fill="#38f9a7"/>
+      <rect x="278" y="170" width="16" height="60" rx="3"/>
+    </g>
+
+    <!-- Diagonal Glass Gloss Reflection -->
+    <polygon points="0,0 165,0 60,258 0,258" fill="#ffffff" opacity="0.045"/>
+  </g>
+
+  <!-- Floating 3D Magnifying Lens Prism -->
+  <g transform="translate(500, 210)" filter="url(#shadow3d)">
+    <line x1="36" y1="36" x2="78" y2="78" stroke="#ffd166" stroke-width="16" stroke-linecap="round"/>
+    <line x1="36" y1="36" x2="78" y2="78" stroke="#fff3c7" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+    <circle cx="0" cy="0" r="46" fill="url(#lensGrad)" stroke="#ffd166" stroke-width="8"/>
+    <circle cx="0" cy="0" r="38" fill="none" stroke="#45d9fd" stroke-width="2" opacity="0.7"/>
+    <path d="M-22 -18 Q-4 -30 16 -16" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <!-- AI sparkle inside lens -->
+    <polygon points="0,-16 4,-4 16,0 4,4 0,16 -4,4 -16,0 -4,-4" fill="#38f9a7" filter="url(#glowSoft)"/>
+  </g>
+</svg>

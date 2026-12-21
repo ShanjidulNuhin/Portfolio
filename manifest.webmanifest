@@ -1,0 +1,19 @@
+{
+  "name": "MD. Shanjidul Islam — Frontend Developer Portfolio",
+  "short_name": "Shanjidul.dev",
+  "description": "Interactive 3D Frontend Developer portfolio of Md. Shanjidul Islam — works offline after first visit.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#060914",
+  "theme_color": "#060914",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
